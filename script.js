@@ -1,6 +1,6 @@
 const typedText = document.getElementById("typed-text");
 
-const phrases = ["Front-end Developer", "ML Enthusiast", "Problem Solver", "Bringing Data to Life"];
+const phrases = ["AI Engineer", "Building RAG Systems", "AI Calling Agents", "Multi-Agent Orchestration", "n8n Automations"];
 let phraseIndex = 0;
 let charIndex = 0;
 
